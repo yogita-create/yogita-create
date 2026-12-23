@@ -18,16 +18,15 @@
 
 ## 👩‍💻 About Me
 
-I'm a **QA Engineer and MCA student** with 1+ year of hands-on experience testing web applications. I work across **manual testing, automation, API testing and SQL data validation**, and I enjoy finding the bug before the user does.
+I'm a **QA Engineer and MCA student** with 1+ year of hands-on experience testing web applications. I work across **manual testing, API testing and SQL data validation**, and I enjoy finding the bug before the user does.
 
-- 🧪 Test automation with **Selenium WebDriver, Java, TestNG and Maven**
 - 🔌 API testing with **Postman** and REST APIs
 - 🗄️ Data validation with **SQL / MySQL / MongoDB**
 - 🔁 Functional, regression, smoke, sanity and integration testing in **Agile** teams
 - 🐞 Defect tracking and reporting in **JIRA**
 - 💻 Also a web developer (React, Node.js), which helps me understand how things break
 
-> 🎯 **Currently looking for:** SDET / Automation Test Engineer / QA Engineer roles
+> 🎯 **Currently looking for:** SDET / QA Engineer roles
 
 ---
 
@@ -71,10 +70,9 @@ flowchart LR
 ### 🧠 Cerebro: RAG-Based PDF Q&A Web App
 > Upload a PDF and ask questions about it using AI.
 
-**Built with:** React · Node.js · Express · MongoDB Atlas · Groq API
+**Built with:** React · Node.js · · MongoDB Atlas · Groq API
 
 **🧪 Testing done:**
-- Automated login and document-upload flows using **Selenium, Java and TestNG**
 - Functional and integration testing of authentication, PDF processing and Q&A
 - Verified uploaded records and session data in **MongoDB** against the UI
 - Found and fixed session and document-ID defects through log and API analysis
